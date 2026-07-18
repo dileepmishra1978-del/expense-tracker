@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Do NOT ignore models or data in this specific app because we want the model to be deployed and data to have a baseline
+# Normally you would ignore data/, but we are shipping the baseline expenses.csv
+# screenshots/ can be ignored so they don't bloat the repo
+screenshots/
